@@ -69,4 +69,4 @@ title('linear convolution');
 
 ## RESULT:
 
-<img width="1050" height="481" alt="WhatsApp Image 2026-12-14 at 10 55 16 PM" src="https://github.com/user-attachments/assets/a9324fd1-0cf6-45e8-b3d6-a58d4df247dd" />
+<img width="1180" height="651" alt="WhatsApp Image 2026-12-14 at 10 54 20 PM" src="https://github.com/user-attachments/assets/0f19f1a8-f4b7-45e9-ab9b-9f88faa78479" />
